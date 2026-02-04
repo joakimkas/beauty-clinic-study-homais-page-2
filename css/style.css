@@ -1,0 +1,23 @@
+
+
+*{background-color:#F3F1E5;}
+
+header {
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    font-size: 14px;
+    margin: 20px;
+}
+
+#hero {
+width: 500px;
+border-radius: 25px;
+margin-left: 20px;
+}
+
+main {
+    font-size: 25px;
+    margin-left: 20px;
+    width: 440px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
